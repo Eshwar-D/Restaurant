@@ -1,0 +1,11 @@
+*{
+    background-color: aquamarine;
+}
+#menu{
+    margin: 50px;
+    padding: 20px;
+    background-color: aliceblue;
+}
+.item{
+    align-items: center;
+}
